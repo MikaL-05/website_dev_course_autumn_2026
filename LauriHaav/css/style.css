@@ -1,0 +1,551 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1 span,
+.logo span {
+    color: #b84b5c;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+p {
+    color: #cccccc;
+}
+
+section {
+    padding: 70px 8%;
+}
+
+.subtitle {
+    color: #d47d89;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #090909;
+    border-bottom: 1px solid #333333;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul a {
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+nav ul a:hover,
+nav ul a.active {
+    color: #d47d89;
+}
+
+
+/* HOMEPAGE HERO AND BACKGROUND IMAGE */
+
+.hero {
+    min-height: 85vh;
+
+    background-color: #111111;
+
+    background-image:
+        linear-gradient(to right, #111111, transparent),
+        url("../images/LH1.jpg");
+
+    background-size: cover, auto 100%;
+    background-position: center, right center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+
+
+/* BUTTONS */
+
+.button {
+    display: inline-block;
+    background-color: #a74454;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #843441;
+}
+
+a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+
+/* INTRODUCTION SECTION */
+
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    background-color: #1c1c1c;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.intro-text p {
+    margin-bottom: 20px;
+}
+
+.intro img {
+    width: 25%;
+    max-height: 450px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 5px;
+}
+
+
+/* MUSIC CARDS */
+
+.music-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.music-card {
+    background-color: #1c1c1c;
+    padding: 20px;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.music-card:hover {
+    transform: translateY(-5px);
+}
+
+.music-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.music-card h3 {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.music-card p {
+    font-size: 15px;
+}
+
+
+/* HEADINGS FOR OTHER PAGES */
+
+.page-header {
+    text-align: center;
+    background-color: #1c1c1c;
+    padding: 80px 20px;
+    border-bottom: 1px solid #333333;
+}
+
+.page-header h1 {
+    font-size: 60px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    font-size: 17px;
+}
+
+.page-header .subtitle {
+    font-size: 13px;
+}
+
+
+/* LISTEN SECTION */
+
+.listen-section {
+    background-color: #1c1c1c;
+    text-align: center;
+}
+
+.listen-section .button {
+    margin: 20px 5px 0;
+}
+
+
+/* CAREER TIMELINE */
+
+.timeline {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.timeline-item {
+    border-left: 3px solid #b84b5c;
+    padding: 15px 25px;
+    margin-bottom: 30px;
+}
+
+.timeline-item h3 {
+    color: #d47d89;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #090909;
+    border-top: 1px solid #333333;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    color: #999999;
+    font-size: 14px;
+}
+
+
+/* TABLET AND MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    .hero {
+        min-height: 75vh;
+        background-position: center top;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        letter-spacing: 3px;
+    }
+
+    .hero-description {
+        font-size: 18px;
+    }
+
+    .intro {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .intro img {
+        width: 100%;
+    }
+
+    .music-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+    .page-header h1 {
+        font-size: 45px;
+    }
+}
+
+
+/* SMALL MOBILE DEVICES */
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 40px;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .music-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}
+.logo img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+/* LIVE AND CONCERTS PAGE */
+
+.live-intro {
+    text-align: center;
+}
+
+.live-intro p {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* LIVE PERFORMANCE CARDS */
+
+.live-highlights {
+    background-color: #1c1c1c;
+}
+
+.live-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.live-card {
+    background-color: #111111;
+    border: 1px solid #333333;
+    border-radius: 5px;
+    padding: 30px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.live-card:hover {
+    transform: translateY(-5px);
+    border-color: #b84b5c;
+}
+
+.live-card .card-number {
+    font-size: 45px;
+    font-weight: bold;
+    color: #d47d89;
+    margin-bottom: 15px;
+}
+
+.live-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.live-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* DECORATIVE SOUNDWAVE */
+
+.soundwave {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 100px;
+    margin-top: 30px;
+}
+
+.soundwave span {
+    width: 8px;
+    background-color: #d47d89;
+    border-radius: 10px;
+}
+
+.soundwave span:nth-child(1),
+.soundwave span:nth-child(9) {
+    height: 20px;
+}
+
+.soundwave span:nth-child(2),
+.soundwave span:nth-child(8) {
+    height: 40px;
+}
+
+.soundwave span:nth-child(3),
+.soundwave span:nth-child(7) {
+    height: 65px;
+}
+
+.soundwave span:nth-child(4),
+.soundwave span:nth-child(6) {
+    height: 45px;
+}
+
+.soundwave span:nth-child(5) {
+    height: 90px;
+}
+
+
+/* CONCERT BANNER */
+
+.concert-banner {
+    text-align: center;
+    padding: 100px 8%;
+
+    background: linear-gradient(
+        135deg,
+        #111111,
+        #54232e,
+        #111111
+    );
+}
+
+.concert-banner h2 {
+    font-size: clamp(32px, 6vw, 75px);
+    line-height: 1.2;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.concert-banner p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* LIVE PAGE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .live-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .live-card {
+        padding: 25px;
+    }
+
+    .concert-banner {
+        padding: 70px 5%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .live-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .live-card {
+        padding: 20px;
+    }
+
+    .soundwave {
+        gap: 7px;
+    }
+
+    .soundwave span {
+        width: 6px;
+    }
+
+    .concert-banner {
+        padding: 60px 5%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .live-card {
+        transition: none;
+    }
+
+    .live-card:hover {
+        transform: none;
+    }
+}
+.music-card {
+    background-color: #1c1c1c;
+    padding: 20px;
+    border: 1px solid #333333;
+    border-radius: 5px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.music-card:hover {
+    transform: translateY(-5px);
+    border-color: #b84b5c;
+}
